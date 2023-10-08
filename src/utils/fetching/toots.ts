@@ -28,20 +28,3 @@ export const getToots = async ({
 
   return supabaseResponse;
 };
-
-interface SingleTootFetchingOptions {
-  supabaseClient: SupabaseClient<Database>;
-  id: string;
-}
-export const getToot = async ({
-  supabaseClient,
-  id,
-}: SingleTootFetchingOptions) => {
-  const supabaseResponse = await supabaseClient
-    .from('toots')
-    .select('*')
-    .match({ id })
-    .single();
-
-  return supabaseResponse;
-};
