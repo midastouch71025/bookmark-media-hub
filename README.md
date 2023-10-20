@@ -43,11 +43,12 @@
 
 ### Screenshots
 
-<img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/feed.png" width="400" />
-<img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/search.png" width="400" />
-<img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/types-sidebar.png" width="400" />
-<img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/tags-sidebar.png" width="400" />
-<img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/toots.png" width="400" />
+<img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/screens/feed.png?raw=true" width="400" />
+<img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/screens/feed-light.png?raw=true" width="400" />
+<img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/screens/search.png?raw=true" width="400" />
+<img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/screens/types-sidebar.png?raw=true" width="400" />
+<img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/screens/tags-sidebar.png?raw=true" width="400" />
+<img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/screens/toots.png?raw=true" width="400" />
 
 ## Getting started
 
