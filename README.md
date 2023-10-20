@@ -47,6 +47,7 @@
 
 <img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/screens/feed.png?raw=true" width="400" />
 <img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/screens/feed-light.png?raw=true" width="400" />
+<img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/screens/add-new.png?raw=true" width="400" />
 <img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/screens/search.png?raw=true" width="400" />
 <img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/screens/types-sidebar.png?raw=true" width="400" />
 <img src="https://raw.githubusercontent.com/midastouch71025/bookmark-media-hub/main/screens/tags-sidebar.png?raw=true" width="400" />
