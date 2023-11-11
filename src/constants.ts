@@ -2,6 +2,8 @@ import urlJoin from 'proper-url-join';
 
 import { RequestOrder } from './types/api';
 
+export const REPO_URL = 'https://github.com/midastouch71025/bookmark-media-hub';
+
 export const ALLOW_SIGNUP = false;
 export const CONTENT = {
   appName: 'Otter',
