@@ -4,7 +4,7 @@
   },
   "homepage": "https://github.com/midastouch71025/bookmark-media-hub-3",
   "name": "@mrmartineau/otter",
-  "packageManager": "pnpm@10.14.0",
+  "packageManager": "pnpm@10.15.0",
   "private": true,
   "repository": {
     "type": "git",
